@@ -1,14 +1,14 @@
 {
- "built": "2026-12-01T00:26:15Z",
+ "built": "2026-12-02T09:32:35Z",
  "feed": "rentch_tenant_turner_full_feed.xml",
  "photos": {
-  "598485": {
-   "source": "https://rf-images-prod-bcdn.rentfaster.ca/598485/slide_11546673.v.197842668ce5f1eda7faed889fc673c6.jpg",
-   "sha256": "ae48db669c572dc8b9ebf1b7cc1802e30b57a52247d66b975c1acdff181178c8",
+  "598484": {
+   "path": "photos/598484.jpg",
+   "source": "https://rf-images-prod-bcdn.rentfaster.ca/598484/slide_11546641.v.0592210efd0d23b65483046a80d2621b.jpg",
+   "sha256": "027f6e18be76b9a5679f68bb87cdd85167b77e480fcd801e0755be83114a9745",
    "width": 600,
-   "height": 400,
-   "copied": "2026-11-08T17:01Z",
-   "path": "photos/598485.jpg"
+   "height": 450,
+   "copied": "2026-12-02T09:32Z"
   },
   "598487": {
    "source": "https://rf-images-prod-bcdn.rentfaster.ca/598487/slide_18909938.v.a21610d263a4b7515044c1142dcd6aa1.jpg",
@@ -51,20 +51,12 @@
    "path": "photos/631598.jpg"
   },
   "635858": {
-   "source": "https://rf-images-prod-bcdn.rentfaster.ca/635858/slide_17393031.v.70377f31f426abc6804c99ce00aa7875.jpg",
-   "sha256": "f04c8d0da06e0b1c0cbdcc920dedcf0274b8324a6949327dbd98e49153c3bde6",
+   "path": "photos/635858.jpg",
+   "source": "https://rf-images-prod-bcdn.rentfaster.ca/635858/slide_19694328.v.747fd974b48f1d5ca1d93e9b445e5868.jpg",
+   "sha256": "20a923f522dfd91b5249f489826b8eb9a0c6185884c313bd30263caefb9ee41e",
    "width": 600,
-   "height": 450,
-   "copied": "2026-11-08T17:01Z",
-   "path": "photos/635858.jpg"
-  },
-  "635859": {
-   "source": "https://rf-images-prod-bcdn.rentfaster.ca/635859/slide_18794526.v.a09407abf02b58d80dc93851dee820a6.jpg",
-   "sha256": "a616fb665f942109b719b13a08170bb1a1cdcdd0c0ef61a46e3adf3f69b9ded8",
-   "width": 600,
-   "height": 450,
-   "copied": "2026-11-08T17:02Z",
-   "path": "photos/635859.jpg"
+   "height": 400,
+   "copied": "2026-12-02T09:32Z"
   },
   "668448": {
    "source": "https://rf-images-prod-bcdn.rentfaster.ca/668448/slide_14686885.v.d0638e8590e639ba5c0e73dbc8a097d0.jpg",
