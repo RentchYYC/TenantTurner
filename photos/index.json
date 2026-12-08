@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08T01:39:31Z",
+ "built": "2026-12-08T22:40:16Z",
  "feed": "rentch_tenant_turner_full_feed.xml",
  "photos": {
   "598484": {
@@ -43,12 +43,12 @@
    "copied": "2026-12-03T13:54Z"
   },
   "631598": {
-   "source": "https://rf-images-prod-bcdn.rentfaster.ca/631598/slide_19081195.v.38db1714e1d1cb8ff7f782657a05ab41.jpg",
-   "sha256": "a89afe4ee3a92f7a09e807e9331c9981023436deff7ab69084d70a0322d6b55f",
-   "width": 450,
-   "height": 600,
-   "copied": "2026-11-08T17:02Z",
-   "path": "photos/631598.jpg"
+   "path": "photos/631598.jpg",
+   "source": "https://rf-images-prod-bcdn.rentfaster.ca/631598/slide_19081201.v.6adaea7d69a23d5aea8e2357f9dba735.jpg",
+   "sha256": "299084ba03fda7d16a380430f4257d2eef96503acdab6e4649d094a3cf261c41",
+   "width": 600,
+   "height": 450,
+   "copied": "2026-12-08T22:40Z"
   },
   "635858": {
    "path": "photos/635858.jpg",
@@ -115,12 +115,12 @@
    "path": "photos/738281.jpg"
   },
   "754051": {
-   "source": "https://rf-images-prod-bcdn.rentfaster.ca/754051/slide_18267504.v.5772e93e4064947c69faf594601eddf7.jpg",
-   "sha256": "8c43fb058fb566f14a62be20ca4fa107527ba3f70fab5d80e6269f52263b2885",
+   "path": "photos/754051.jpg",
+   "source": "https://rf-images-prod-bcdn.rentfaster.ca/754051/slide_18267503.v.36d8db9e7ca0081f9f7ae5d6e3678c92.jpg",
+   "sha256": "595f2638fd0714bd663ab00cf9cc802941c59f4051f7973997703a99ef05dd64",
    "width": 600,
    "height": 450,
-   "copied": "2026-11-08T17:01Z",
-   "path": "photos/754051.jpg"
+   "copied": "2026-12-08T22:40Z"
   },
   "782574": {
    "source": "https://rf-images-prod-bcdn.rentfaster.ca/782574/slide_18673737.v.2a1b17405877286304e8a580620a6f14.jpg",
@@ -129,6 +129,14 @@
    "height": 600,
    "copied": "2026-11-08T17:02Z",
    "path": "photos/782574.jpg"
+  },
+  "783933": {
+   "path": "photos/783933.jpg",
+   "source": "https://rf-images-prod-bcdn.rentfaster.ca/783933/slide_18719675.v.71cafdac43bfb9b330e3667331472acb.jpg",
+   "sha256": "bd513cecedb873bb456471a4a58115f78d6a6582c19040cee4f2f6d6b94fcdb3",
+   "width": 600,
+   "height": 450,
+   "copied": "2026-12-08T22:40Z"
   },
   "787166": {
    "source": "https://rf-images-prod-bcdn.rentfaster.ca/787166/slide_18847016.v.6b10791f6bccfd1d09bc42d9d7f7e431.jpg",
