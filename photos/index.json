@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08T22:40:16Z",
+ "built": "2026-12-10T01:48:20Z",
  "feed": "rentch_tenant_turner_full_feed.xml",
  "photos": {
   "598484": {
@@ -58,6 +58,14 @@
    "height": 400,
    "copied": "2026-12-02T09:32Z"
   },
+  "649969": {
+   "path": "photos/649969.jpg",
+   "source": "https://rf-images-prod-bcdn.rentfaster.ca/649969/slide_13861797.v.b4d2935e892bd322865bd9c3d0f0ac17.jpg",
+   "sha256": "96785c863a10caade3e5d77a21f45cbdf5f2fa583705013d97c135e23a49cbeb",
+   "width": 600,
+   "height": 400,
+   "copied": "2026-12-10T01:48Z"
+  },
   "668448": {
    "source": "https://rf-images-prod-bcdn.rentfaster.ca/668448/slide_14686885.v.d0638e8590e639ba5c0e73dbc8a097d0.jpg",
    "sha256": "823a069616f55ccad315f82957cded451f0d0e2d9753a7585b3dbdbd3b01d634",
@@ -73,6 +81,14 @@
    "width": 600,
    "height": 450,
    "copied": "2026-12-03T13:54Z"
+  },
+  "692251": {
+   "path": "photos/692251.jpg",
+   "source": "https://rf-images-prod-bcdn.rentfaster.ca/692251/slide_15685431.v.59d93c36f9db7b7f95a9b18fe71f0432.jpg",
+   "sha256": "e6a4179a8005f6587e2b4ee18303abd12a9398f8b2476d65918cfe449715ed97",
+   "width": 600,
+   "height": 400,
+   "copied": "2026-12-10T01:48Z"
   },
   "693938": {
    "source": "https://rf-images-prod-bcdn.rentfaster.ca/693938/slide_15739884.v.495138316f6812b0bfccff491723b9e0.jpg",
