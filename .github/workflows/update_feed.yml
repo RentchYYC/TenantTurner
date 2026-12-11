@@ -9,6 +9,12 @@ on:
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
 
+# Dec 10 2026 (Rentch OS): the OS starts this job at 7, 9, 11 am, 1, 3, 5, 7, 9 pm Calgary and on "Refresh from RentFaster now";
+# never two at once (a second start waits for the first).
+concurrency:
+  group: rentch-feed
+  cancel-in-progress: false
+
 jobs:
   generate-feed:
     runs-on: ubuntu-latest
