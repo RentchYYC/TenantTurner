@@ -19,6 +19,7 @@ import io
 import json
 import os
 import requests
+import sys
 import time
 import re
 from datetime import datetime, timezone
@@ -474,10 +475,11 @@ def build_xml(search_listings: list) -> str:
 
     for rf_search in search_listings:
         listing_id = str(rf_search.get("ref_id", rf_search.get("id", "")))
-        print(f"  Fetching detail for listing {listing_id} ({rf_search.get('address', '')})...")
+        print(f"  Listing {listing_id} ({rf_search.get('address', '')})")
 
-        rf_detail = fetch_listing_detail(listing_id, headers)
-        time.sleep(0.5)
+        # Dec 10 2026 (Rentch OS): RentFaster's listing.json detail page answers 404 for every listing, so it is no longer called
+        # (27 needless requests a run). Everything comes from the search results; photos use the search result's slide.
+        rf_detail = {}
 
         # Apply any manual overrides for this listing
         if listing_id in LISTING_OVERRIDES:
@@ -520,11 +522,17 @@ def build_xml(search_listings: list) -> str:
 def main():
     listings = fetch_rentfaster_listings(RENTFASTER_USER_ID)
 
+    # Dec 10 2026 (Rentch OS): a search that stopped part-way (RentFaster refused, 403/429, or an error) writes NOTHING and fails the run,
+    # so a half list never closes ads in the OS; the OS skips its next start and tells Leasing.
+    if not FETCH_COMPLETE:
+        print("RentFaster's search stopped part-way: no feed written this time.")
+        sys.exit(1)
+
     if not listings:
         print("No listings found. Check your user_ID or network connection.")
         return
 
-    print(f"\nFound {len(listings)} listing(s). Fetching full details and building XML...")
+    print(f"\nFound {len(listings)} listing(s). Building XML...")
     xml_output = build_xml(listings)
 
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
