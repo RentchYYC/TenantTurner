@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T15:00:32Z",
+ "built": "2026-12-18T16:57:42Z",
  "feed": "rentch_tenant_turner_full_feed.xml",
  "photos": {
   "598484": {
@@ -65,14 +65,6 @@
    "width": 600,
    "height": 400,
    "copied": "2026-12-10T01:48Z"
-  },
-  "668448": {
-   "source": "https://rf-images-prod-bcdn.rentfaster.ca/668448/slide_14686885.v.d0638e8590e639ba5c0e73dbc8a097d0.jpg",
-   "sha256": "823a069616f55ccad315f82957cded451f0d0e2d9753a7585b3dbdbd3b01d634",
-   "width": 600,
-   "height": 450,
-   "copied": "2026-11-08T17:02Z",
-   "path": "photos/668448.jpg"
   },
   "680695": {
    "path": "photos/680695.jpg",
